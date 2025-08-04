@@ -1,32 +1,64 @@
-# ChatGPT-clone-MERN
+# 🚀 CogniChat - AI GPT Utility Web App
 
-# Update
-  - ***There won't be any response as the OpenAI API's free trial got expired on 1 June 2023.***
+CogniChat is a full-stack AI-powered web app built using the MERN stack (MongoDB, Express, React, Node.js). It integrates with OpenRouter and ClipDrop APIs to offer advanced AI utilities such as chatbot, summarizer, JS converter, and sci-fi image generator — all with JWT-based authentication.
 
-ChatGPT (GPT-3) Clone with additional features: 
-- AI Chatbot
-- Text Summarization
-- Paragraph Generator
-- Code  Converter
-- AI Image Generator
+---
 
-using OpenAI API. 
-<br>
-MERN Web-App with auth.
+## 🧠 Features
 
+- 💬 AI Chatbot (OpenRouter)
+- 📝 Text Summarizer
+- 📄 Paragraph Generator
+- 💻 JavaScript Code Converter
+- 🌌 Sci-Fi Image Generator (ClipDrop)
+- 🔐 JWT Authentication
 
-## How to run the application locally: 
- 
-1. Clone the project.
+---
 
-1. Install dependencies in both **client** and **server** folder by using <br> command `npm install` or `npm i`
+## 📦 Tech Stack
 
-1.  Complete the .env file in **server** folder. 
-    - Connect to MongoDB. 
-    - Add your OpenAI API Key. 
-    - Enter remaining fields.
+- **Frontend**: React, Material UI
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB Atlas
+- **APIs**: OpenRouter (for GPT tasks), ClipDrop (for image generation)
+- **Auth**: JWT-based Login/Register
 
-1.  To run the application, first move to **server** folder using command `cd server` <br> Then use command `npm run dev` to start the application.
+---
+
+## 🚀 Getting Started (Local Setup)
+
+### 1. Clone the Project
+
+```bash
+git clone https://github.com/YourUsername/CogniChat.git
+cd CogniChat
+
+2. Install Dependencies
+
+cd server
+npm install
+
+cd ../client
+npm install
+
+3. Setup Environment Variables
+In the /server folder, create a .env file and add:
+
+PORT=4000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+OPENROUTER_API_KEY=your_openrouter_api_key
+CLIPDROP_API_KEY=your_clipdrop_api_key
+
+4. Start the App
+
+# Start Backend
+cd server
+npm run dev
+
+# Start Frontend
+cd ../client
+npm start
 
 ### Give it a star if helpful!
 
